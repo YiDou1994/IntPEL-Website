@@ -1,5 +1,12 @@
 [
   {
+    "date": "November 2026",
+    "title": "Yi Dou co-presents an IEEE PEAC tutorial on grid-to-chip power delivery",
+    "body": "At IEEE PEAC 2026 in Suzhou, China, Yi Dou and colleagues discussed power delivery for AI data centres, including high-efficiency converters, integrated magnetics and matrix transformers.",
+    "source": "https://www.peac-conf.org/Home/Menu/299",
+    "sourceLabel": "View tutorial details"
+  },
+  {
     "date": "September 2026",
     "title": "Yijie Qian joins the team",
     "body": "Yijie Qian joined Tyndall as a Research Assistant in September 2026.",
@@ -7,10 +14,18 @@
     "sourceLabel": "LinkedIn profile"
   },
   {
-    "date": "16–19 June 2026",
-    "title": "Tyndall abstract accepted for EPoSS Annual Forum 2026",
-    "body": "The forum in Braga, Portugal, accepted an abstract by Raúl Henares Vargas, Cian Ó Mathúna, Yi Dou and colleagues at Tyndall.",
-    "source": "https://www.linkedin.com/posts/tyndall-national-institute_delighted-to-share-that-tyndalls-paper-abstract-activity-7447604648745619456-h5Ua"
+    "date": "June 2026",
+    "title": "Yi Dou delivers a tutorial at the ECPE workshop on magnetic components",
+    "body": "Yi Dou presented recent advances in power delivery for AI accelerators in data centres at the ECPE workshop in Kassel, Germany.",
+    "source": "https://www.ecpe.org/index.php?eID=dumpFile&f=49151&t=f&token=1c2e090c031797efa6c66a2eb9a01ee64ef1e97d#page=2",
+    "sourceLabel": "View programme"
+  },
+  {
+    "date": "June 2026",
+    "title": "Raúl Henares Vargas presents stripline inductor models at PCIM",
+    "body": "At PCIM 2026 in Nuremberg, Germany, Raúl presented a method that combines physical principles with data-driven modelling of stripline inductors for high-density power converters.",
+    "source": "https://download.mesago.de/PCIM/2026/Conference/PCI2026_Conference-Program_preliminary.pdf#page=34",
+    "sourceLabel": "View programme"
   },
   {
     "date": "May 2026",
