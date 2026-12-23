@@ -4,7 +4,7 @@ import {renderSite,languages,routes,pageUrl,translate,pageTitle} from '../lib/si
 const out=resolve('gh-pages-output'),base='/IntPEL-Website',stylesheet='site-v27.css';
 if(out!==resolve(process.cwd(),'gh-pages-output'))throw new Error('Unexpected export directory');
 rmSync(out,{recursive:true,force:true});mkdirSync(out,{recursive:true});
-cpSync('public/power-module.webp',`${out}/power-module.webp`);
+cpSync('public/silicon-integration.webp',`${out}/silicon-integration.webp`);
 for(const folder of ['brands','people']){mkdirSync(`${out}/${folder}`,{recursive:true});for(const file of readdirSync(`public/${folder}`)){if(!file.includes('-TNI-'))cpSync(`public/${folder}/${file}`,`${out}/${folder}/${file}`);}}
 writeFileSync(`${out}/${stylesheet}`,readFileSync('app/globals.css','utf8').replace("@import 'tailwindcss';",''));writeFileSync(`${out}/.nojekyll`,'');
 for(const [lang] of languages)for(const page of routes){
