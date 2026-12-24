@@ -4,7 +4,12 @@
     "title": "Yi Dou co-presents an IEEE PEAC tutorial on grid-to-chip power delivery",
     "body": "At IEEE PEAC 2026 in Suzhou, China, Yi Dou and colleagues discussed power delivery for AI data centres, including high-efficiency converters, integrated magnetics and matrix transformers.",
     "source": "https://www.peac-conf.org/Home/Menu/299",
-    "sourceLabel": "View tutorial details"
+    "sourceLabel": "View tutorial details",
+    "tutorial": {
+      "title": "High-Efficiency, High-Density Grid-to-Chip (GtC) Power Solutions for AI Data Centers",
+      "event": "IEEE PEAC 2026",
+      "slides": null
+    }
   },
   {
     "date": "September 2026",
@@ -18,7 +23,12 @@
     "title": "Yi Dou delivers a tutorial at the ECPE workshop on magnetic components",
     "body": "Yi Dou presented recent advances in power delivery for AI accelerators in data centres at the ECPE workshop in Kassel, Germany.",
     "source": "https://www.ecpe.org/index.php?eID=dumpFile&f=49151&t=f&token=1c2e090c031797efa6c66a2eb9a01ee64ef1e97d#page=2",
-    "sourceLabel": "View programme"
+    "sourceLabel": "View programme",
+    "tutorial": {
+      "title": "Recent Developments in Data Centre Power for AI Engines",
+      "event": "ECPE Workshop 2026",
+      "slides": null
+    }
   },
   {
     "date": "June 2026",
