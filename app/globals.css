@@ -269,3 +269,8 @@ header nav a:is(:hover,:focus-visible) {color:var(--accent);text-decoration:unde
 .rinn-mark {display:block;width:100%;height:auto;filter:url(#rinn-on-white)}
 .content > .project-note {margin:14px 0 0;color:var(--grey);font-size:15px;line-height:1.55}
 .openings-list li {font-size:22px;line-height:1.35}
+
+/* Text-only homepage until new research photography is available. */
+.overview .intro.intro-text-only{display:block;grid-template-columns:none}
+.overview .intro.intro-text-only>div{max-width:900px}
+.overview .intro.intro-text-only>div>p:not(.eyebrow){max-width:80ch}
