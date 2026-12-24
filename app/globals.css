@@ -62,7 +62,7 @@ nav a:hover,nav a:focus-visible{color:var(--accent);background:var(--paper)}
 .application-list strong{font-weight:400}
 .application-list span{color:var(--ink)}
 .project-list{border-top:1px solid var(--accent)}
-.project-list article{padding:18px 0;border-bottom:1px solid var(--line)}
+.project-list article{padding:18px 0}
 .project-list h3{font-size:19px;font-weight:400;margin:0 0 4px}
 .project-list p{margin:0;color:var(--ink)}
 .year-menu{display:flex;gap:10px;margin:0 0 38px;padding:0;border:0}
@@ -264,5 +264,8 @@ header nav a:is(:hover,:focus-visible) {color:var(--accent);text-decoration:unde
   .project-mark {width:148px;height:104px}
 }
 
-.rinn-mark {filter:url(#rinn-on-white)}
+/* Keep the white letterbox outside the filter, which treats white as solid teal. */
+.rinn-frame {display:grid;place-items:center}
+.rinn-mark {display:block;width:100%;height:auto;filter:url(#rinn-on-white)}
+.content > .project-note {margin:14px 0 0;color:var(--grey);font-size:15px;line-height:1.55}
 .openings-list li {font-size:22px;line-height:1.35}
