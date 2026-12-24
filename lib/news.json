@@ -20,18 +20,6 @@
   },
   {
     "date": "June 2026",
-    "title": "Yi Dou delivers a tutorial at the ECPE workshop on magnetic components",
-    "body": "Yi Dou presented recent advances in power delivery for AI accelerators in data centres at the ECPE workshop in Kassel, Germany.",
-    "source": "https://www.ecpe.org/index.php?eID=dumpFile&f=49151&t=f&token=1c2e090c031797efa6c66a2eb9a01ee64ef1e97d#page=2",
-    "sourceLabel": "View programme",
-    "tutorial": {
-      "title": "Recent Developments in Data Centre Power for AI Engines",
-      "event": "ECPE Workshop 2026",
-      "slides": null
-    }
-  },
-  {
-    "date": "June 2026",
     "title": "Raúl Henares Vargas presents stripline inductor models at PCIM",
     "body": "At PCIM 2026 in Nuremberg, Germany, Raúl presented a method that combines physical principles with data-driven modelling of stripline inductors for high-density power converters.",
     "source": "https://download.mesago.de/PCIM/2026/Conference/PCI2026_Conference-Program_preliminary.pdf#page=34",
