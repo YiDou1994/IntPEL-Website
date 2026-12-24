@@ -12,10 +12,31 @@
     }
   },
   {
+    "date": "November 2026",
+    "title": "Yijie Qian receives the IEEE PELS Graduate Studies Fellowship",
+    "body": "Yijie Qian receives the 2026 IEEE PELS Graduate Studies Fellowship.",
+    "source": "https://www.ieee-pels.org/announcements/2026-pels-awards-recipients/",
+    "sourceLabel": "IEEE PELS awards"
+  },
+  {
+    "date": "November 2026",
+    "title": "Yijie Qian completes his PhD and transitions to a postdoctoral researcher role",
+    "body": "Yijie successfully defended his doctoral thesis and completed his PhD degree in November 2026. He continues his research with our team as a Postdoctoral Researcher.",
+    "source": "https://www.linkedin.com/in/yijie-qian-aa731b281/",
+    "sourceLabel": "LinkedIn profile"
+  },
+  {
     "date": "September 2026",
     "title": "Yijie Qian joins the team",
     "body": "Yijie Qian joined Tyndall as a Research Assistant in September 2026.",
     "source": "https://www.linkedin.com/in/yijie-qian-aa731b281/",
+    "sourceLabel": "LinkedIn profile"
+  },
+  {
+    "date": "September 2026",
+    "title": "Chenyang Zhang continues his research journey with our team as a PhD student",
+    "body": "Chenyang Zhang continues his research journey with our team as a PhD student, building on his MSc thesis project.",
+    "source": "https://ie.linkedin.com/in/waiwh91",
     "sourceLabel": "LinkedIn profile"
   },
   {
@@ -24,13 +45,6 @@
     "body": "At PCIM 2026 in Nuremberg, Germany, Raúl presented a method that combines physical principles with data-driven modelling of stripline inductors for high-density power converters.",
     "source": "https://download.mesago.de/PCIM/2026/Conference/PCI2026_Conference-Program_preliminary.pdf#page=34",
     "sourceLabel": "View programme"
-  },
-  {
-    "date": "May 2026",
-    "title": "Chenyang Zhang joins the team",
-    "body": "Chenyang Zhang joined Tyndall in May 2026, working on physics-guided and data-driven modelling for integrated magnetics and power electronic systems.",
-    "source": "https://ie.linkedin.com/in/waiwh91",
-    "sourceLabel": "LinkedIn profile"
   },
   {
     "date": "2026",
@@ -46,8 +60,8 @@
   },
   {
     "date": "January 2025",
-    "title": "Yi Dou joins as Senior Researcher",
-    "body": "Yi Dou took up the Senior Researcher role at Tyndall in January 2025.",
+    "title": "Yi Dou joins Tyndall as Senior Researcher",
+    "body": "Yi Dou joined Tyndall in January 2025 as a Senior Researcher and Scientist in the Integrated Power & Energy Systems Research Programme.",
     "source": "https://ie.linkedin.com/in/yidou",
     "sourceLabel": "LinkedIn profile"
   }
