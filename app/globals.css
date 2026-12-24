@@ -270,7 +270,18 @@ header nav a:is(:hover,:focus-visible) {color:var(--accent);text-decoration:unde
 .content > .project-note {margin:14px 0 0;color:var(--grey);font-size:15px;line-height:1.55}
 .openings-list li {font-size:22px;line-height:1.35}
 
-/* Text-only homepage until new research photography is available. */
-.overview .intro.intro-text-only{display:block;grid-template-columns:none}
-.overview .intro.intro-text-only>div{max-width:900px}
-.overview .intro.intro-text-only>div>p:not(.eyebrow){max-width:80ch}
+/* Text-led research homepage. */
+.overview .intro.intro-text-only{display:block;padding:48px 0 36px}
+.overview .intro.intro-text-only>div{max-width:none}
+.overview .intro.intro-text-only h1{font-size:clamp(32px,3.5vw,46px);text-wrap:initial;margin:12px 0 20px}
+.overview .intro.intro-text-only>div>p:not(.eyebrow){max-width:105ch;font-size:18px;line-height:1.75}
+.overview .intro-text-only .overview-links{margin-top:22px;gap:28px}
+.overview .overview-row{grid-template-columns:minmax(180px,1fr) minmax(0,3fr);gap:32px;padding:32px 0}
+.overview .overview-row h2{text-wrap:initial}
+.overview .featured-projects{gap:36px}
+.overview .featured-projects h3{text-wrap:initial}
+.overview .brief{grid-template-columns:145px minmax(0,1fr);padding:10px 0;border-bottom:1px solid var(--line)}
+.overview .brief+.brief{margin-top:0}
+.overview .brief h3{text-wrap:initial;font-size:17px}
+@media(max-width:960px){.overview .intro.intro-text-only{padding:32px 0 28px}.overview .intro.intro-text-only>div>p:not(.eyebrow){font-size:16px}.overview .overview-row{grid-template-columns:1fr;gap:18px;padding:26px 0}}
+@media(max-width:600px){.overview .featured-projects{gap:24px}.overview .brief{grid-template-columns:1fr;gap:4px}}
