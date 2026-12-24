@@ -12,8 +12,14 @@ for(const [lang] of languages)for(const page of routes){
    const local=match[1].slice(base.length).split('#')[0];
    assert(existsSync(`gh-pages-output${local}${local.endsWith('/')?'index.html':''}`),`Broken link: ${match[1]}`);
  }
+ if(page==='publications'){
+   for(const heading of ['Research Outputs','Publications','Tutorials']){
+     assert(html.includes('>'+translate(heading,lang)+'<'),lang+' missing '+heading);
+   }
+ }
  if(page==='people'){
-   const directory=html.split('<div class="member-list">')[1].split('<h2>'+translate('Director of Integrated Power and Energy Systems Research Programme',lang))[0];
+   assert(html.includes('<h2>'+translate('Programme Director',lang)+'</h2>'));
+   const directory=html.split('<div class="member-list">')[1].split('<h2>'+translate('Programme Director',lang))[0];
    assert(!directory.includes('<img'), 'Directory must not contain portraits');
    assert(!directory.includes('member-grid'));
    for(const m of teamMembers){assert(directory.includes(pageUrl('people/'+m.slug,lang,base)));assert(directory.includes(m.linkedin));}
