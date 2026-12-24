@@ -4,7 +4,7 @@ import {renderSite,languages,routes,pageUrl,translate,pageTitle} from '../lib/si
 const out=resolve('gh-pages-output'),base='/IntPEL-Website',stylesheet='site-v33.css';
 if(out!==resolve(process.cwd(),'gh-pages-output'))throw new Error('Unexpected export directory');
 rmSync(out,{recursive:true,force:true});mkdirSync(out,{recursive:true});
-cpSync('public/silicon-integration.webp',`${out}/silicon-integration.webp`);
+cpSync('intpel-real-closeups-v2.png',`${out}/intpel-real-closeups-v2.png`);
 if(existsSync('public/slides'))cpSync('public/slides',`${out}/slides`,{recursive:true});
 for(const folder of ['brands','people']){mkdirSync(`${out}/${folder}`,{recursive:true});for(const file of readdirSync(`public/${folder}`)){if(!file.includes('-TNI-'))cpSync(`public/${folder}/${file}`,`${out}/${folder}/${file}`);}}
 writeFileSync(`${out}/${stylesheet}`,readFileSync('app/globals.css','utf8').replace("@import 'tailwindcss';",''));writeFileSync(`${out}/.nojekyll`,'');
